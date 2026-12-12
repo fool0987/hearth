@@ -1,0 +1,6 @@
+{
+  "name": "Hearth & Margin",
+  "description": "A cozy 3D house exploration game featuring a crackling hearth, a grand mahogany library with readable books, and a rainy window reading nook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
